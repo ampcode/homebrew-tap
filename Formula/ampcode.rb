@@ -1,7 +1,7 @@
 class Ampcode < Formula
   desc "CLI for Amp, the frontier coding agent"
   homepage "https://ampcode.com/"
-  version "0.0.1796932842-gda495f"
+  version "0.0.1796947272-g06c364"
   license :cannot_represent
 
   livecheck do
@@ -11,21 +11,21 @@ class Ampcode < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://static.ampcode.com/cli/0.0.1796932842-gda495f/amp-darwin-arm64"
-      sha256 "b6f4759e28b748b95f2565583b9d38772161102e06aa939bad4abf32a883a427"
+      url "https://static.ampcode.com/cli/0.0.1796947272-g06c364/amp-darwin-arm64"
+      sha256 "2bfe01143facc71fd4919e731aff30a6b73a10fdb59e8cd8b103ca628af44c1b"
     else
-      url "https://static.ampcode.com/cli/0.0.1796932842-gda495f/amp-darwin-x64"
-      sha256 "d6dbe4be40d3cf04f8cc0201bf8f1e5b9879f488dadee2583afad2ffe052d74f"
+      url "https://static.ampcode.com/cli/0.0.1796947272-g06c364/amp-darwin-x64"
+      sha256 "66700c8a630d8b8cdce262a2bf64c68a4790113906a9e98d7c978948e658743f"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://static.ampcode.com/cli/0.0.1796932842-gda495f/amp-linux-arm64"
-      sha256 "73c72774f020bf2a28ce93d1317ea3589a0691ac96f0dc5355abc9272346da82"
+      url "https://static.ampcode.com/cli/0.0.1796947272-g06c364/amp-linux-arm64"
+      sha256 "6d8adb59f0707c2cdae9772c6179ee1cd09c8d55858793baa7d4bd3252bbeef2"
     else
-      url "https://static.ampcode.com/cli/0.0.1796932842-gda495f/amp-linux-x64"
-      sha256 "7a2cbb670d977fc7094034d1f6cb3979bb4397cd4a4e3b99bb1831b77ca4d29e"
+      url "https://static.ampcode.com/cli/0.0.1796947272-g06c364/amp-linux-x64"
+      sha256 "c8a380cec175ae623212eef09181190ef653099273158e8313688d9bc6caf24d"
     end
   end
 
