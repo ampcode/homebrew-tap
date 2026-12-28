@@ -1,6 +1,6 @@
 cask "amp@beta" do
-  version "1.0,1877"
-  sha256 "cafd7ee3e85a8cdd493f9edd970688d3bcf055ed847b7a5943090dd7de5b904e"
+  version "1.0,1879"
+  sha256 "aae550bfc35484b3e3ca80c5c3da80b82b0e054cd16282df93657d12c9ab52ca"
 
   url "https://static.ampcode.com/mac/Amp-#{version.csv.first}-#{version.csv.second}.dmg"
   name "Amp"
